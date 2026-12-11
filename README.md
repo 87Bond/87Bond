@@ -91,7 +91,7 @@
 <div align="center">
 
 <!-- quote-start -->
-> First, solve the problem. Then, write the code. — John Johnson
+> Premature optimization is the root of all evil. — Donald Knuth
 <!-- quote-end -->
 
 </div>
